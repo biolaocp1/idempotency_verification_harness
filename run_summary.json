@@ -1,0 +1,15 @@
+{
+  "actual_historical_corpus_found": false,
+  "actual_api_exercised": false,
+  "evidence_mode": "controlled_streaming_historical_fixture",
+  "historical_requests_replayed": 2000000,
+  "pattern_executions": 2000000,
+  "controlled_violations": 945716,
+  "violation_signatures": {
+    "crash_after_side_effect_before_outcome_persist": 333333,
+    "concurrency_plus_delayed_retry": 306038,
+    "delayed_retry_after_retention_expiry": 306010,
+    "concurrent_claim_race": 335
+  },
+  "tests_passed": 15
+}
